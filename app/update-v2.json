@@ -1,32 +1,32 @@
 {
  "format": 2,
  "package": "org.ivanivorontsov.tiho",
- "version_code": 33,
- "version_name": "2.4.7",
+ "version_code": 34,
+ "version_name": "2.4.8",
  "min_version_code": 1,
- "apk_url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.7/tiho-browser-2.4.7-arm64-v8a.apk",
- "sha256": "7aed54ae199299f9e37942541fa7b2ee4fc0299e17fb4547c86bc67237604e21",
- "size": 101570005,
+ "apk_url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.8/tiho-browser-2.4.8-arm64-v8a.apk",
+ "sha256": "1c6bbaff1076107562b203c55ab6db3d03ff451859dfdd1e1c90396fba030e2a",
+ "size": 101511905,
  "cert_sha256": "CA:8B:DA:71:17:F3:99:86:2F:C7:E5:1D:F6:B7:BA:25:83:95:DD:CB:86:56:4D:D0:E2:5E:19:16:88:3B:AB:DD",
- "released": "2026-12-15T22:00:52Z",
- "expires": 1801260052,
- "notes": "Тихо 2.4.7: GeckoView 162.0.20261214154921 (исправления безопасности движка)",
- "gecko_version": "162.0.20261214154921",
+ "released": "2026-12-22T09:20:07Z",
+ "expires": 1801819207,
+ "notes": "Тихо 2.4.8: GeckoView 162.0.20261218144139 (исправления безопасности движка)",
+ "gecko_version": "162.0.20261218144139",
  "apks": {
   "arm64-v8a": {
-   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.7/tiho-browser-2.4.7-arm64-v8a.apk",
-   "sha256": "7aed54ae199299f9e37942541fa7b2ee4fc0299e17fb4547c86bc67237604e21",
-   "size": 101570005
+   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.8/tiho-browser-2.4.8-arm64-v8a.apk",
+   "sha256": "1c6bbaff1076107562b203c55ab6db3d03ff451859dfdd1e1c90396fba030e2a",
+   "size": 101511905
   },
   "armeabi-v7a": {
-   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.7/tiho-browser-2.4.7-armeabi-v7a.apk",
-   "sha256": "931e933ece56c06d0ec466f2d1705c9649473330749f53f3e4496f074689025b",
-   "size": 98631585
+   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.8/tiho-browser-2.4.8-armeabi-v7a.apk",
+   "sha256": "0374e31531e77ea21162dc63a865ac0b7864afdddc946faaaa3d390d8c0f692e",
+   "size": 98548661
   },
   "x86_64": {
-   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.7/tiho-browser-2.4.7-x86_64.apk",
-   "sha256": "e0321bc846967954f75da674301145d726324e29b749f9c8b6420dd687388a5b",
-   "size": 106671553
+   "url": "https://github.com/ivanivorontsov-sudo/tiho-updates/releases/download/app-v2.4.8/tiho-browser-2.4.8-x86_64.apk",
+   "sha256": "d78e39ad0c3ca3809ee7318d442eb5e0ad5abe713d2b97548f9ed3f38a3a041b",
+   "size": 106723289
   }
  }
 }
